@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #121212;   
+    color: #eaeaea;        
+    padding-top: 70px; 
+}
+
+header {
+    background: #c40000;  
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.subtitle {
+    margin-top: -10px;
+    opacity: 0.9;
+}
+
+h2 {
+    color: #c40000;       
+}
+
+ul {
+    padding-left: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+/* SEZIONI E CARDS */
+section {
+    background: #1c1c1c;  
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.section-gradient {
+    background: transparent;
+    border: none;
+}
+
+.card-gradient {
+    background: #1c1c1c;
+    border: 1px solid #333;
+    color: #eaeaea;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-gradient:hover {
+    transform: translateY(-5px);
+    border-color: #c40000;
+    box-shadow: 0 5px 15px rgba(196, 0, 0, 0.4);
+}
+
+.card-gradient h5 {
+    color: #c40000;
+    font-weight: bold;
+}
+
+.card-gradient .btn-primary {
+    background-color: #c40000 !important;
+    border: none !important;
+}
+
+.card-gradient .btn-primary:hover {
+    background-color: #a30000 !important;
+}
+
+/* Nascondi elementi */
+.hidden {
+    display: none;
+}
+
+/* CARD ORA */
+.center-box {
+    text-align: center;
+    background: transparent; 
+    border: 1px solid #333;   
+    padding: 20px;
+}
+
+.center-box button {
+    background-color: #c40000;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.center-box button:hover {
+    background-color: #a30000;
+}
+
+#dataOra {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    background: #1c1c1c;
+    color: #eaeaea;      
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-block;
+    border: 1px solid #c40000;
+}
+
+/* MODAL */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.overlay .box {
+    background: #121212;
+    color: #eaeaea;
+    width: 80%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    animation: zoomIn 0.3s ease;
+    border: 1px solid #c40000;
+}
+
+@keyframes zoomIn {
+    0% { transform: scale(0.8); }
+    100% { transform: scale(1); }
+}
+
+.hidden {
+    display: none;
+    pointer-events: none;
+}
+
+/* Pulsante Powerlifting */
+.btn-warning {
+    background-color: #c40000 !important;
+    border-color: #c40000 !important;
+    color: white;
+}
+
+.btn-warning:hover {
+    background-color: #a30000 !important;
+    border-color: #a30000 !important;
+}
